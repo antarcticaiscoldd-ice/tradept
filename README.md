@@ -2,11 +2,15 @@
 
 # Tradept
 
-What a Roblox limiteds trade is really worth, and which one to send next. For Windows 10 and 11.
+What a Roblox limiteds trade is really worth, and which one to send next. For Windows 10 and 11, and for Parrot OS.
 
-### [Download Tradept](https://github.com/antarcticaiscoldd-ice/tradept/releases/latest/download/Tradept.zip)
+### [Download for Windows](https://github.com/antarcticaiscoldd-ice/tradept/releases/latest/download/Tradept.zip)
 
 Open the zip, start "Tradept Setup.exe" and type your Roblox username. After that it updates itself.
+
+### [Download for Parrot OS](https://github.com/antarcticaiscoldd-ice/tradept/releases/latest/download/Tradept-linux.tar.gz)
+
+Right-click the download and extract it. Double-click "Tradept", choose Execute if your desktop asks, and press Install. It updates itself too. Made for KDE and MATE, the desktops of Parrot, on PCs with an Intel or AMD processor.
 
 ![Home: what your items are worth, how they do against the market, and what to send](pictures/home.png)
 
@@ -34,7 +38,7 @@ Every limited with its price of today: rising, falling, on sale for too little, 
 
 - **Goal.** Pick an item, and it works out the trades that lead to it.
 - **Trade ads.** It posts your ad on Rolimon's by itself.
-- **Alerts** on Windows, and on your phone through Discord: a good offer, an item off hold, a value that changes.
+- **Alerts** on your computer, and on your phone through Discord: a good offer, an item off hold, a value that changes.
 - **History.** Every finished trade with what it brought you, also as an Excel file.
 - **Small window** that stays next to Roblox while you trade.
 - **Nine themes**, from black to paper.
